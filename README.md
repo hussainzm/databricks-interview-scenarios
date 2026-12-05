@@ -14,7 +14,7 @@ Client and employer names are replaced with generic labels.
 | Day | Topic | Scenario | Lab | Status |
 |---|---|---|---|---|
 | 01 | Delta Lake: ACID, time travel, UNDROP | Delta vs Parquet; why lakehouse over a DW | Bad-load rollback with RESTORE, UNDROP | ✅ [done](day-01-delta-lake/) |
-| 02 | Medallion architecture | New platform: batch + real-time | Bronze → silver → gold on TPC-H | ⏳ |
+| 02 | Medallion architecture | New platform: batch + real-time | Bronze → silver → gold on TPC-H | ✅ [done](day-02-medallion/) |
 | 03 | Ingestion patterns | Choosing an ingestion pattern per source | Auto Loader, checkpoint, schema rescue | ⏳ |
 | 04 | SCD2 + idempotency | Write a MERGE for SCD2 | SCD2 MERGE, rerun-safe | ⏳ |
 | 05 | Streaming fundamentals | Source breaks: how not to lose data | Rate source, checkpoint restart | ⏳ |
